@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>レーダーチャート作成ツール</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>レーダーチャート作成ツール</h1>
+
+        <div class="input-group">
+            <label for="chart-labels">項目名 (カンマ区切り)</label>
+            <textarea id="chart-labels" rows="3" placeholder="例: 国語,数学,英語,理科,社会">攻撃力,防御力,スピード,知力,運</textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="chart-scores">点数 (カンマ区切り)</label>
+            <textarea id="chart-scores" rows="3" placeholder="例: 4,5,3,5,2">9,6,7,8,10</textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="max-score">チャートの最大値</label>
+            <input type="number" id="max-score" value="10">
+        </div>
+
+        <button id="create-chart-btn">チャートを作成・更新</button>
+
+        <div class="chart-container">
+            <canvas id="radar-chart"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
